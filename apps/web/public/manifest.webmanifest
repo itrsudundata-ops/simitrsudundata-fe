@@ -1,0 +1,46 @@
+{
+  "name": "SIMITA — RSUD Undata",
+  "short_name": "SIMITA",
+  "description": "Sistem Manajemen IT Terpadu RSUD Undata Palu — Portal Pelaporan, Tiket Real-time, Knowledge Base, KPI & Inventaris",
+  "start_url": "/portal",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f1f7f5",
+  "theme_color": "#15514d",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Buat Laporan IT",
+      "short_name": "Lapor",
+      "url": "/portal",
+      "icons": [{ "src": "/assets/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Scan QR Aset",
+      "short_name": "Scan QR",
+      "url": "/portal?scan=1",
+      "icons": [{ "src": "/assets/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Login Petugas SIMRS",
+      "short_name": "Login",
+      "url": "/login",
+      "icons": [{ "src": "/assets/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

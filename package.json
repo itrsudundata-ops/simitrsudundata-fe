@@ -1,0 +1,18 @@
+{
+  "name": "simitrsudundata-frontend",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @simita/web",
+    "build": "npm run build -w @simita/web",
+    "preview": "npm run preview -w @simita/web"
+  }
+}
